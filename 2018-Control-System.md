@@ -4,10 +4,10 @@ As decided per issue #10:
 - Andymark Chassis
 - {ToughBox | EvoShifter(SingleSolenoid, defaulting low)} Gearboxes
 - E4T Optical Encoders for Each Side of the Chassis
-  - Wired via TalonSRX Breakout Board / Sentinel Board
+  - Wired via TalonSRX Breakout Board
 - TalonSRX wired via CAN
 - {4 | 6} CIMs for Motors
-- NavX for Gyro
+- PigeonIMU wired via SRX for Gyro
 - More Board for Port Expansion
 
 ## Velocity-based Motor Control:
