@@ -8,7 +8,6 @@ As decided per issue #10:
 - TalonSRX wired via CAN
 - {4 | 6} CIMs for Motors
 - PigeonIMU wired via SRX for Gyro
-- More Board for Port Expansion
 
 ## Velocity-based Motor Control:
 - TalonSRX wired via CAN
