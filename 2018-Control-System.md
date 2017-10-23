@@ -22,4 +22,4 @@ As decided per issue #10:
 - [Potentiometer](http://www.andymark.com/product-p/am-2619.htm) wired to Rio
 
 ## Pneumatic Actuators
-- {Single | [Double](http://www.andymark.com/CKD-4GA120-M5-E01-4-double-solenoid-valve-p/am-2343.htm)} Solenoid wired to PCM
+- {[Single](http://www.andymark.com/product-p/am-2344.htm) | [Double](http://www.andymark.com/CKD-4GA120-M5-E01-4-double-solenoid-valve-p/am-2343.htm)} Solenoid wired to PCM
