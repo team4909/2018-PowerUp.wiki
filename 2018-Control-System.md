@@ -4,7 +4,7 @@ As decided per issue #10:
 - [Andymark Chassis](http://www.andymark.com/AM14U3-p/am-14u3.htm)
 - {ToughBox | EvoShifter(SingleSolenoid, defaulting low)} Gearboxes [Gearbox Link](http://www.andymark.com/EVO-s/643.htm)
 - [E4T Optical Encoders](http://www.andymark.com/E4T-OEM-Miniature-Optical-Encoder-Kit-p/am-3132.htm) for Each Side of the Chassis 
-  - Wired via [TalonSRX Breakout Board](http://www.andymark.com/product-p/am-2633.htm)
+  - Wired via [TalonSRX Breakout Board](http://www.ctr-electronics.com/talon-srx-encoder-breakout-board.html)
 - [TalonSRX](http://www.ctr-electronics.com/control-system/talon-srx.html) wired via CAN
 - {4 | 6} [CIMs](http://www.andymark.com/CIM-Motor-p/am-0255.htm)for Driv train Motors
 - [PigeonIMU](http://www.ctr-electronics.com/control-system/gadgeteer-imu-module-pigeon.html) wired via SRX for Gyro
