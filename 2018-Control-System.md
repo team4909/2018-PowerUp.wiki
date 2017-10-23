@@ -17,9 +17,9 @@ As decided per issue #10:
 - [REVSpark Motor Controller](http://www.revrobotics.com/spark/) wired via PWM
 
 ## Non-continuous Rotational Motor Control:
-- [REVSpark Motor Controller](http://www.revrobotics.com/spark/) wired via PWM 
-- Limit switches on both ends wired directly to motor controller in an NO circuit
+- [REVSpark Motor Controller](http://www.revrobotics.com/spark/) wired via PWM
 - [Potentiometer](http://www.andymark.com/product-p/am-2619.htm) wired to Rio
+- Limit switches on both ends wired directly to motor controller in an NO circuit
 
 ## Pneumatic Actuators
 - {[Single](http://www.andymark.com/product-p/am-2344.htm) | [Double](http://www.andymark.com/CKD-4GA120-M5-E01-4-double-solenoid-valve-p/am-2343.htm)} Solenoid wired to PCM
