@@ -6,7 +6,7 @@ As decided per issue #10:
 - [E4T Optical Encoders](http://www.andymark.com/E4T-OEM-Miniature-Optical-Encoder-Kit-p/am-3132.htm) for Each Side of the Chassis 
   - Wired via [TalonSRX Breakout Board](http://www.ctr-electronics.com/talon-srx-encoder-breakout-board.html)
 - [TalonSRX](http://www.ctr-electronics.com/control-system/talon-srx.html) wired via CAN
-- {4 | 6} [CIMs](http://www.andymark.com/CIM-Motor-p/am-0255.htm)for Driv train Motors
+- {4 | 6} [CIMs](http://www.andymark.com/CIM-Motor-p/am-0255.htm) for Drivetrain Motors
 - [PigeonIMU](http://www.ctr-electronics.com/control-system/gadgeteer-imu-module-pigeon.html) wired via SRX for Gyro
 
 ## Velocity-based Motor Control:
