@@ -5,7 +5,7 @@ As decided per issue #10:
 - {ToughBox | EvoShifter(SingleSolenoid, defaulting low)} Gearboxes [Gearbox Link](http://www.andymark.com/EVO-s/643.htm)
 - [E4T Optical Encoders](http://www.andymark.com/E4T-OEM-Miniature-Optical-Encoder-Kit-p/am-3132.htm) for Each Side of the Chassis 
   - Wired via [TalonSRX Breakout Board](http://www.andymark.com/product-p/am-2633.htm)
-- [TalonSRX](http://www.andymark.com/Talon-SRX-p/am-2854.htm) wired via CAN(http://www.andymark.com/Talon-SRX-p/am-2854.htm)
+- [TalonSRX](http://www.andymark.com/Talon-SRX-p/am-2854.htm) wired via CAN
 - {4 | 6} CIMs for Motors [CIMs Link](http://www.andymark.com/CIM-Motor-p/am-0255.htm)
 - PigeonIMU wired via SRX for Gyro [PigeonIMU Link](http://www.andymark.com/product-p/am-3556.htm)
 
