@@ -5,7 +5,7 @@ As decided per issue #10:
 - Gearbox Choices
   - [ToughBox](http://www.andymark.com/tbmini-options-p/am-tbminioptions.htm)
   - [EvoShifter Shifting Gearbox](http://www.andymark.com/EVO-s/643.htm)
-    - [Single Solenoid](http://www.andymark.com/product-p/am-2344.htm), defaulting low
+    - [Single Solenoid](http://www.andymark.com/product-p/am-2344.htm) to enable defaulting to low gear
 - [E4T Optical Encoders](http://www.andymark.com/E4T-OEM-Miniature-Optical-Encoder-Kit-p/am-3132.htm) for Each Side of the Chassis 
   - Wired via [TalonSRX Breakout Board](http://www.ctr-electronics.com/talon-srx-encoder-breakout-board.html)
 - [TalonSRX Motor Controller](http://www.ctr-electronics.com/control-system/talon-srx.html) wired via CAN
