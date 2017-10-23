@@ -14,10 +14,10 @@ As decided per issue #10:
 - [VP Gearbox](https://www.vexrobotics.com/versaplanetary.html#v2) w/ [VP Encoder](https://www.vexrobotics.com/vexpro/motors-electronics/encoders/217-5046.html)
 
 ## Voltage-based Motor Motor Control:
-- [REVSpark](http://www.revrobotics.com/spark/) Motor Controllers wired via PWM
+- [REVSpark](http://www.revrobotics.com/spark/) wired via PWM
 
 ## Non-continuous Rotational Motor Control:
-- [REVSpark](http://www.revrobotics.com/spark/) Motor Controllers wired via PWM 
+- [REVSpark](http://www.revrobotics.com/spark/) wired via PWM 
 - Limit switches on both ends wired directly to motor controller in an NO circuit
 - [Potentiometer](http://www.andymark.com/product-p/am-2619.htm) wired to Rio
 
