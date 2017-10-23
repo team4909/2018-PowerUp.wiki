@@ -11,7 +11,7 @@ As decided per issue #10:
 
 ## Velocity-based Motor Control:
 - [TalonSRX](http://www.ctr-electronics.com/control-system/talon-srx.html) wired via CAN
-- VP Gearbox w/ VP Encoder [VP Gearbox Link](https://www.vexrobotics.com/versaplanetary.html#v2)
+- [VP Gearbox](https://www.vexrobotics.com/versaplanetary.html#v2) w/ [VP Encoder] (https://www.vexrobotics.com/vexpro/motors-electronics/encoders/217-5046.html)
 
 ## Voltage-based Motor Motor Control:
 - [REVSpark](http://www.revrobotics.com/spark/) Motor Controllers wired via PWM
