@@ -1,5 +1,3 @@
-As decided per issue #10:
-
 ## Drivetrain:
 - [Andymark Chassis](http://www.andymark.com/AM14U3-p/am-14u3.htm)
 - {[ToughBox](http://www.andymark.com/tbmini-options-p/am-tbminioptions.htm) | [EvoShifter](http://www.andymark.com/EVO-s/643.htm) w/ [Single Solenoid](http://www.andymark.com/product-p/am-2344.htm)}
