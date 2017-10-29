@@ -10,7 +10,7 @@ Beyond storing code, GitHub offers a whole suite of tools to help teams work tog
 GitHub "issues" should be created for **ALL** proposed changes to our codebase, including new features and bug fixes.
 
 ## Milestones
-Every week, we will choose a set of issues to work on and delegate tasks among the software sub-team. These collections of issues become "milestones" and can be found under the milestones tab in GitHub.
+Every week during build season, we will choose a set of issues to work on and delegate tasks among the software sub-team. These collections of issues become "milestones" and can be found under the milestones tab in GitHub.
 
 ## Branches
 Branches **MUST** also be created for **ALL** changes to our codebase. Branches essentially allow us to safely modify a copy of the code without risk of breaking the competition-ready code. 
