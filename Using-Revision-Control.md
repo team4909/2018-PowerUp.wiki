@@ -29,6 +29,6 @@ This allows for your changes to be safely integrated into the competition-ready 
 - Pull Request is Created
 - PR is merged by software lead/mentor
 
-# Git Reference
+# Advanced Git Reference
 http://learnstemlabs.com/articles/Getting%20started%20with%20GIT.pdf
 http://learnstemlabs.com/articles/gitcheatsheet/
