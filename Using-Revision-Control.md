@@ -31,6 +31,7 @@ This allows for your changes to be safely integrated into the competition-ready 
 
 # Git Reference (GUI)
 We'll be using [GitHub Desktop](https://desktop.github.com)
+- [Getting Started with GitHub Desktop](https://help.github.com/desktop/guides/getting-started-with-github-desktop/)
 - [Contributing to Projects](https://help.github.com/desktop/guides/contributing-to-projects/)
 
 # Advanced Git Reference (command prompt)
