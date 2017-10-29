@@ -1,4 +1,4 @@
-As part of our BionicFramework initiative, we have decided on a select few types of subsystems that are repeated throughout the years. All of the subsystems mentioned below will have code already written and can easily be integrated. 
+As part of our BionicFramework initiative, we have decided on a select few types of subsystems that are repeated throughout the years. All of the subsystems mentioned below will have code already written and can quickly be integrated. 
 
 However, that's not to say we cannot do more, please create an issue if you think there is something we could add.
 
@@ -23,9 +23,9 @@ However, that's not to say we cannot do more, please create an issue if you thin
 - [Potentiometer](http://www.andymark.com/product-p/am-2619.htm) wired to Rio
 - Limit switches on both ends wired directly to motor controller in an NO circuit
 
+## Pneumatic Actuators
+- {[Single](http://www.andymark.com/product-p/am-2344.htm) | [Double](http://www.andymark.com/CKD-4GA120-M5-E01-4-double-solenoid-valve-p/am-2343.htm)} Solenoid wired to PCM
+
 ## LED Strips
 - [Arduino R3](https://www.amazon.com/Arduino-Uno-R3-Microcontroller-A000066/dp/B008GRTSV6/ref=sr_1_4?s=industrial&ie=UTF8&qid=1509304530&sr=1-4&keywords=arduino+uno)
 - [Adafruit Neopixels 1460](https://www.amazon.com/Adafruit-NeoPixel-Digital-RGB-Strip/dp/B00XQN3AF0/ref=sr_1_1?ie=UTF8&qid=1507808318&sr=8-1&keywords=neopixels+1460)
-
-## Pneumatic Actuators
-- {[Single](http://www.andymark.com/product-p/am-2344.htm) | [Double](http://www.andymark.com/CKD-4GA120-M5-E01-4-double-solenoid-valve-p/am-2343.htm)} Solenoid wired to PCM
