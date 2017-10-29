@@ -23,7 +23,7 @@ This allows for your changes to be safely integrated into the competition-ready 
 
 # Summary of Team Workflow
 - GitHub Issues are created for feature requests from mechanical as well as bug fixes
-- During weekly meetings, the software sub-team will choose which issues to tackle in the upcoming week. A milestone will then be created in GitHub and tasks will be assigned.
+- During weekly meetings, the software sub-team will choose which issues to tackle in the upcoming week and tasks will be assigned.
 - Assignee creates branch
   - Code changes are made in branch
   - Pull request to master is created
