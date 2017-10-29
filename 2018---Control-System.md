@@ -1,4 +1,4 @@
-As part of our BionicFramework initiative, we have decided on a select few types of subsystems that are repeated throughout the years. All of the subsystems mentioned below will have code already written and can quickly be integrated. 
+As part of our BionicFramework initiative, we have focused on a select few types of subsystems that are repeated throughout the years. All of the subsystems mentioned below will have code already written and can quickly be integrated. 
 
 However, that's not to say we cannot do more, please create an issue if you think there is something we could add.
 
