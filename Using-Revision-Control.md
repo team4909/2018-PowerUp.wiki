@@ -13,7 +13,7 @@ GitHub "issues" should be created for **ALL** proposed changes to our codebase, 
 Every week during build season, we will choose a set of issues to work on and delegate tasks among the software sub-team. These collections of issues become "milestones" and can be found under the milestones tab in GitHub.
 
 ## Branches
-Branches **MUST** also be created for **ALL** changes to our codebase. Branches essentially allow us to safely modify a copy of the code without risk of breaking the competition-ready code. 
+Branches **MUST** also be created for **ALL** changes to our codebase. Branches essentially allow us to safely modify a copy of the code without the risk of breaking the competition-ready code. 
 
 Branches should be either named **"FEATURE-XYZ"** or **"DEFECT-XYZ"**, depending on whether the issue is a bug fix or a new feature request. The XYZ would then be the issue number for tracking purposes.
 
