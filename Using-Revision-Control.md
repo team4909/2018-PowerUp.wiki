@@ -29,6 +29,10 @@ This allows for your changes to be safely integrated into the competition-ready 
   - Pull request to master is created
   - PR is merged by software lead/mentor
 
-# Advanced Git Reference
-http://learnstemlabs.com/articles/Getting%20started%20with%20GIT.pdf
-http://learnstemlabs.com/articles/gitcheatsheet/
+# Git Reference (GUI)
+We'll be using [GitHub Desktop](https://desktop.github.com)
+- [Contributing to Projects](https://help.github.com/desktop/guides/contributing-to-projects/)
+
+# Advanced Git Reference (command prompt)
+- [Getting Started with Git](http://learnstemlabs.com/articles/Getting%20started%20with%20GIT.pdf)
+- [Git Cheat Sheet](http://learnstemlabs.com/articles/gitcheatsheet/)
