@@ -28,4 +28,4 @@ However, that's not to say we cannot do more, please create an issue if you thin
 
 ## LED Strips
 - [Arduino R3](https://www.amazon.com/Arduino-Uno-R3-Microcontroller-A000066/dp/B008GRTSV6/ref=sr_1_4?s=industrial&ie=UTF8&qid=1509304530&sr=1-4&keywords=arduino+uno) wired via I2C
-- [Adafruit Neopixels 1460](https://www.amazon.com/Adafruit-NeoPixel-Digital-RGB-Strip/dp/B00XQN3AF0/ref=sr_1_1?ie=UTF8&qid=1507808318&sr=8-1&keywords=neopixels+1460)
+- [Adafruit Neopixels 1460 LED Strip](https://www.amazon.com/Adafruit-NeoPixel-Digital-RGB-Strip/dp/B00XQN3AF0/ref=sr_1_1?ie=UTF8&qid=1507808318&sr=8-1&keywords=neopixels+1460)
