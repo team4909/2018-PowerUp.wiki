@@ -1,6 +1,4 @@
-Welcome to the BionicFramework wiki!
-
-# RobotFramework Documentation
+# BionicFramework Documentation
 - [Framework Architecture](https://github.com/FRCteam4909/BionicFramework/wiki/Robot-Architecture)
 - [2018 Control System Specification](https://github.com/FRCteam4909/BionicFramework/wiki/2018---Control-System)
 - [Using a Voltage-Based Subsystem](https://github.com/FRCteam4909/BionicFramework/wiki/Using-a-Voltage-Based-Subsystem)
