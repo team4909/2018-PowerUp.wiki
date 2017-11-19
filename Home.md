@@ -1,4 +1,4 @@
-# Team 4909's BioncFramework Wiki
+# Team 4909's BionicFramework Wiki
 - [Team 4909 Robot Software Team Workflow](https://github.com/FRCteam4909/BionicFramework/wiki/Robot-Software-Team-Workflow)
 
 ## Bionic Framework Specification & Documentation
