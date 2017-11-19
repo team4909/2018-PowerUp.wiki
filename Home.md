@@ -15,6 +15,8 @@
 ### Git Reference (GUI)
 - [Getting Started with GitHub Desktop](https://help.github.com/desktop/guides/getting-started-with-github-desktop/)
 - [Contributing to Projects](https://help.github.com/desktop/guides/contributing-to-projects/)
+- [Understanding Git Issues](https://guides.github.com/features/issues/)
+- [Searching Git Issues](https://help.github.com/articles/searching-issues-and-pull-requests/)
 
 ### Markdown Reference
 - [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet)
