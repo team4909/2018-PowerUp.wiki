@@ -1,10 +1,10 @@
 # Team 4909's Software Wiki
-- [Team 4909 Software Team Workflow](https://github.com/FRCteam4909/BionicFramework/wiki/Software-Team-Workflow.md)
+- [Team 4909 Software Team Workflow](https://github.com/FRCteam4909/BionicFramework/wiki/Software-Team-Workflow)
 
 ## Bionic Framework Specification & Documentation
-- [2018 Control System Specification](https://github.com/FRCteam4909/BionicFramework/wiki/2018-Control-System.md)
-- [BionicFramework Architecture](https://github.com/FRCteam4909/BionicFramework/wiki/Robot-Architecture.md)
-- [Using a Voltage-Based Subsystem](https://github.com/FRCteam4909/BionicFramework/wiki/Using-a-Voltage-Based-Subsystem.md)
+- [2018 Control System Specification](https://github.com/FRCteam4909/BionicFramework/wiki/2018-Control-System)
+- [BionicFramework Architecture](https://github.com/FRCteam4909/BionicFramework/wiki/Robot-Architecture)
+- [Using a Voltage-Based Subsystem](https://github.com/FRCteam4909/BionicFramework/wiki/Using-a-Voltage-Based-Subsystem)
 
 ## External Reference
 
