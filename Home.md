@@ -1,5 +1,5 @@
-# Team 4909's Software Wiki
-- [Team 4909 Software Team Workflow](https://github.com/FRCteam4909/BionicFramework/wiki/Software-Team-Workflow)
+# Team 4909's BioncFramework Wiki
+- [Team 4909 Robot Software Team Workflow](https://github.com/FRCteam4909/BionicFramework/wiki/Software-Team-Workflow)
 
 ## Bionic Framework Specification & Documentation
 - [2018 Control System Specification](https://github.com/FRCteam4909/BionicFramework/wiki/2018-Control-System)
