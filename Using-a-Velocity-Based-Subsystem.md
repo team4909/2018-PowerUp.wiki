@@ -29,7 +29,7 @@ Initialize in Robot Map
 ```
 shooter = new Shooter(new CANTalon(5), 0.004, 0, 0, 0.028);
 ```
-Use SetVoltage Command
+Use SetVelocity Command
 ```
-driverGamepad.buttonHeld(BionicF310.RT, new SetVelocity(Robot.shooter.shoot));
+manipulatorGamepad.buttonHeld(BionicF310.RT, new SetVelocity(Robot.shooter.fullSpeed));
 ```
