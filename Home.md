@@ -5,7 +5,7 @@
 - [2018 Control System Specification](https://github.com/FRCteam4909/BionicFramework/wiki/2018-Control-System)
 - [BionicFramework Architecture](https://github.com/FRCteam4909/BionicFramework/wiki/Robot-Architecture)
 - [Using a Voltage-Based Subsystem](https://github.com/FRCteam4909/BionicFramework/wiki/Using-a-Voltage-Based-Subsystem)
-- [Using a Velocity-Based Subsystem] (https://github.com/FRCteam4909/BionicFramework/wiki/Using-a-Velocity-Based-Subsystem)
+- [Using a Velocity-Based Subsystem](https://github.com/FRCteam4909/BionicFramework/wiki/Using-a-Velocity-Based-Subsystem)
 
 ## External Reference
 
