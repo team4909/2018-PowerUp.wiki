@@ -11,8 +11,8 @@ public class Shooter extends BionicVelocitySubsystem {
 	public VelocitySetpoint fullSpeed  = new VelocitySetpoint(this, 3500.0);
 	public VoltageSetpoint fullVoltage  = new VoltageSetpoint(this, 1.0);
 	
-	public Shooter(CANTalon speedController, double 0.004, double 0, double 0, double 0.028) {
-		super(speedController, 0.004, 0, 0, 0.028);
+	public Shooter(CANTalon speedController, double p, double i, double d, double f) {
+		super(speedController, p, i, d, f);
 	}
 	
 	public Shooter(CANTalon speedController, double p, double i, double d, double f, boolean inverted) {
@@ -27,7 +27,7 @@ public static Shooter shooter;
 ```
 Initialize in Robot Map
 ```
-shooter = new Shooter(new Spark(7));
+shooter = new Shooter(new CANTalon(5), 0.004, 0, 0, 0.028);
 ```
 Use SetVoltage Command
 ```
