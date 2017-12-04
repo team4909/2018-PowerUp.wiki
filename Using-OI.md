@@ -10,5 +10,5 @@ driverGamepadShooterSpeedAxis = BionicF310.LY;
 ```
 Define Buttons
 ```
-driverGamepad.buttonPressed(BionicF310.LB, new SetVelocity(Robot.shoot.fullSpeed));
+driverGamepad.buttonPressed(BionicF310.LB, new SetVelocity(Robot.shooter.fullSpeed));
 ```
