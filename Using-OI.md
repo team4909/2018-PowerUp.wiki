@@ -8,7 +8,7 @@ Initialize in OI
 driverGamepad = new BionicF310(0);
 driverGamepadShooterSpeedAxis = BionicF310.LY;
 ```
-Define Buttons
+Define Buttons in initButtons()
 ```
 driverGamepad.buttonPressed(BionicF310.LB, new SetVelocity(Robot.shooter.fullSpeed));
 ```
