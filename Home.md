@@ -25,6 +25,9 @@
 - [Understanding Git Issues](https://guides.github.com/features/issues/)
 - [Searching Git Issues](https://help.github.com/articles/searching-issues-and-pull-requests/)
 
+### Java Reference
+- [Intro to Java by IBM](https://www.ibm.com/developerworks/learn/java/intro-to-java-course/)
+
 ### Markdown Reference
 - [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet)
 
