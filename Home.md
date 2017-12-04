@@ -26,6 +26,7 @@
 - [Searching Git Issues](https://help.github.com/articles/searching-issues-and-pull-requests/)
 
 ### Java Reference
+- [Learn Java by Code Academy](https://www.codecademy.com/learn/learn-java)
 - [Intro to Java by IBM](https://www.ibm.com/developerworks/learn/java/intro-to-java-course/)
 
 ### Markdown Reference
