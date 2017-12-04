@@ -14,9 +14,10 @@
 
 ## External Reference
 
-### WPILib Reference
+### Control System Reference
 - [FRC Control System Documentation](http://wpilib.screenstepslive.com/s/currentCS)
 - [WPILib Java Documentation](http://first.wpi.edu/FRC/roborio/release/docs/java/)
+- [Understanding PID](https://www.youtube.com/watch?v=4Y7zG48uHRo)
 
 ### Git Reference (GUI)
 - [Getting Started with GitHub Desktop](https://help.github.com/desktop/guides/getting-started-with-github-desktop/)
