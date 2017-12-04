@@ -10,4 +10,4 @@ Going forward, our code will be designed slightly differently than the standard 
 ## Structure of Code During Season: 
 - org.team4909.preseason2018.core
 - org.team4909.preseason2018.autonomous
-- org.team4909.preseason2018.commands
+- org.team4909.preseason2018.subsystems
