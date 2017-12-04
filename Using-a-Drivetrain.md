@@ -1,10 +1,10 @@
 Define in Robot
-```
+```java
 public static BionicDrivetrain drivetrain;
 ```
 
 Initialize in SubsystemInit()
-```
+```java
 drivetrain = new Drivetrain(
 	new Spark(0), // Drive Left Motors
 	new Spark(1), // Drive Right Motors
@@ -17,12 +17,12 @@ drivetrain = new Drivetrain(
 ```
 
 Use SetDriveDirection Command
-```
+```java
 driverGamepad.buttonHeld(BionicF310.RT, new SetDriveDirection(Direction.Reverse);
 ```
 
 
 Use SetDriveGear Command
-```
+```java
 driverGamepad.buttonHeld(BionicF310.RT, new SetDriveGear(Gear.Low);
 ```
