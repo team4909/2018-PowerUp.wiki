@@ -20,15 +20,18 @@ public class Shooter extends BionicVelocitySubsystem {
 	}
 }
 
-```java
-Define in Robot
 ```
+
+Define in Robot
+```java
 public static Shooter shooter;
 ```
+
 Initialize in SubsystemInit()
 ```java
 shooter = new Shooter(new CANTalon(5), 0.004, 0, 0, 0.028);
 ```
+
 Use SetVelocity Command
 ```java
 manipulatorGamepad.buttonHeld(BionicF310.RT, new SetVelocity(Robot.shooter.fullSpeed));
