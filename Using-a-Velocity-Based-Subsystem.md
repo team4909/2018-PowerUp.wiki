@@ -21,11 +21,11 @@ public class Shooter extends BionicVelocitySubsystem {
 }
 
 ```
-Define in Robot Map
+Define in Robot
 ```
 public static Shooter shooter;
 ```
-Initialize in Robot Map
+Initialize in SubsystemInit()
 ```
 shooter = new Shooter(new CANTalon(5), 0.004, 0, 0, 0.028);
 ```
