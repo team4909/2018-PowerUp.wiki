@@ -20,12 +20,12 @@ public class Climber extends BionicVoltageSubsystem {
 }
 ```
 
-Define in Robot Map
+Define in Robot
 ```
 public static Climber climber;
 ```
 
-Initialize in Robot Map
+Initialize in SubsystemInit()
 ```
 climber = new Climber(new Spark(7));
 ```
