@@ -1,5 +1,5 @@
 Create Subsystem Class and Configure Setpoints
-```
+```java
 package org.team4909.preseason2018.subsystems;
 
 import org.team4909.bionic.utils.setpoints.VoltageSetpoint;
@@ -21,16 +21,16 @@ public class Climber extends BionicVoltageSubsystem {
 ```
 
 Define in Robot
-```
+```java
 public static Climber climber;
 ```
 
 Initialize in SubsystemInit()
-```
+```java
 climber = new Climber(new Spark(7));
 ```
 
 Use SetVoltage Command
-```
+```java
 driverGamepad.buttonHeld(BionicF310.RT, new SetVoltage(Robot.climber.climb));
 ```
