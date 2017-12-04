@@ -1,5 +1,5 @@
 Create Subsystem Class and Configure Setpoints
-```
+```java
 package org.team4909.preseason2018.subsystems;
 
 import org.team4909.bionic.utils.setpoints.VelocitySetpoint;
@@ -20,16 +20,16 @@ public class Shooter extends BionicVelocitySubsystem {
 	}
 }
 
-```
+```java
 Define in Robot
 ```
 public static Shooter shooter;
 ```
 Initialize in SubsystemInit()
-```
+```java
 shooter = new Shooter(new CANTalon(5), 0.004, 0, 0, 0.028);
 ```
 Use SetVelocity Command
-```
+```java
 manipulatorGamepad.buttonHeld(BionicF310.RT, new SetVelocity(Robot.shooter.fullSpeed));
 ```
