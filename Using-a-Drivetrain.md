@@ -18,11 +18,11 @@ drivetrain = new Drivetrain(
 
 Use SetDriveDirection Command
 ```java
-driverGamepad.buttonHeld(BionicF310.RT, new SetDriveDirection(Direction.Reverse);
+driverGamepad.buttonPressed(BionicF310.RT, new SetDriveDirection(Direction.Reverse);
 ```
 
 
 Use SetDriveGear Command
 ```java
-driverGamepad.buttonHeld(BionicF310.RT, new SetDriveGear(Gear.Low);
+driverGamepad.buttonPressed(BionicF310.RT, new SetDriveGear(Gear.Low);
 ```
