@@ -3,13 +3,6 @@
 
 ## Bionic Framework Specification & Documentation
 - [2018 Control System Specification](https://github.com/FRCteam4909/BionicFramework/wiki/2018-Control-System)
-  - [Using an Operator Interface](https://github.com/FRCteam4909/BionicFramework/wiki/Using-OI)
-  - [Using a Drivetrain](https://github.com/FRCteam4909/BionicFramework/wiki/Using-a-Drivetrain)
-  - [Using a Voltage-Based Subsystem](https://github.com/FRCteam4909/BionicFramework/wiki/Using-a-Voltage-Based-Subsystem)
-  - [Using a Velocity-Based Subsystem](https://github.com/FRCteam4909/BionicFramework/wiki/Using-a-Velocity-Based-Subsystem)
-  - [Using a Compressor](https://github.com/FRCteam4909/BionicFramework/wiki/Using-a-Compressor)
-  - [Using a Power Distribution Panel](https://github.com/FRCteam4909/BionicFramework/wiki/Using-the-Power-Distribution-Panel)
-  - [Using an Arduino](https://github.com/FRCteam4909/BionicFramework/wiki/Using-an-Arduino)
 - [BionicFramework Architecture](https://github.com/FRCteam4909/BionicFramework/wiki/Robot-Architecture)
 
 
